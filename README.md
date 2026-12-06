@@ -6,7 +6,7 @@
 
 ##  💻️ About Me
 
-- 📖I’m currently a third-year student at Karadeniz Technical University.
+- 📖I’m currently a fourth-year student at Karadeniz Technical University.
 - 🔭I’m currently studying computer logic in class and teaching myself web development.
 - 🌱 I’m always curious about learning new technologies and improving my coding skills.
 - 💬 I’m interested in HTML, CSS, JavaScript, Flutter and backend technologies like Golang.    
